@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+     rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+    >
+    <title>Formulario</title>
+</head>
+<body><header></header>
+    <main class="container">
+        <form method="POST">
+        <label for="id">Id</label>
+        <input id="id" type="text" placeholder="05" required name="id" type="button" title="ingrese el id" autofocus>
+
+        <label for="nombre">nombre</label>
+        <input id="nombre" type="text" placeholder="Router Principal" required name="nombre" type="button" title="ingrese el nombre">
+
+        <label for="descripcion">descripcion</label>
+        <textarea id="descripcion" type="text" placeholder="Router de borde para salida a Internet" required name="descripcion" type="button" title="ingrese su descripcion"></textarea>
+        
+        <label for="ip">ip</label>
+        <input id="ip" type="text" placeholder="192.168.1.1" required name="ip" type="button" title="ingrese la ip">
+
+        <label for="mac">mac</label>
+        <input id="mac" type="text" placeholder="00:1A:2B:3C:4D:5E" required name="mac" type="button" title="ingrese la mac">
+
+        <label for="ubicacion">ubicacion</label>
+        <input id="ubicacion" type="text" placeholder="Sala de servidores" required name="ubicacion" type="button" title="ingrese la ubicacion">
+
+        <label for="tipo">tipo</label>
+        <input id="tipo" type="text" placeholder="Router" required name="tipo" type="button" title="ingrese su tipo">
+
+        <label for="otros">otros</label>
+        <textarea id="otros" type="text" placeholder="dañado" required name="otros" type="button" title="ingrese algun otro detalle"></textarea>
+    
+        <input type="submit" value="Agregar">
+        </form>
+    </main>
+    <footer></footer>
+</body>
+</html>
