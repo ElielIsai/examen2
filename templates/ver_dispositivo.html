@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+     rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+    >
+    <title>ver dispositivos</title>
+</head>
+<body>
+    <header>Examen 2</header>
+    <main class="container">
+        <h2>Dispositivos guardados</h2><br>
+        <div class="grid">
+            {% for datos in data %}
+                <div><p><strong>id: </strong>{{datos.id}}</p></div>
+                <div><p><strong>nombre: </strong>{{datos.nombre}}</p></div>
+                <div><p><strong>descripcion: </strong>{{datos.descripcion}}</p></div>
+                <div><p><strong>ip: </strong>{{datos.ip}}</p></div>
+                <div><p><strong>mac</strong>{{datos.mac}}</p></div>
+                <div><p><strong>ubicacion</strong>{{datos.ubicacion}}</p></div>
+                <div><p><strong>otros</strong>{{datos.otros}}</p></div>
+                <a href="{{ url_for('modificar_dispositivo')}}">Modificar</a>
+            {% else %}
+                <p>no hay dispositivos agregados</p>
+            {% endfor %}
+        </div>
+    </main>
+    <footer>XD</footer>
+</body>
+</html>

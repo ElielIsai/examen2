@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+     rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+    >
+    <title>Formulario</title>
+</head>
+<body><header></header>
+    <main class="container">
+        <form method="POST">
+        <label for="id">Id</label>
+        <input id="id" type="text" value="{{data.id}}" required name="id" type="button" title="ingrese el id" autofocus>
+
+        <label for="nombre">nombre</label>
+        <input id="nombre" type="text" value="{{data.nombre}}" required name="nombre" type="button" title="ingrese el nombre">
+
+        <label for="descripcion">descripcion</label>
+        <textarea id="descripcion" type="text" value="{{data.descripcion}}" required name="descripcion" type="button" title="ingrese su descripcion"></textarea>
+        
+        <label for="ip">ip</label>
+        <input id="ip" type="text" value="{{data.ip}}" required name="ip" type="button" title="ingrese la ip">
+
+        <label for="mac">mac</label>
+        <input id="mac" type="text" value="{{data.mac}}" required name="mac" type="button" title="ingrese la mac">
+
+        <label for="ubicacion">ubicacion</label>
+        <input id="ubicacion" type="text" value="{{data.ubicacion}}" required name="ubicacion" type="button" title="ingrese la ubicacion">
+
+        <label for="tipo">tipo</label>
+        <input id="tipo" type="text" value="{{data.tipo}}" required name="tipo" type="button" title="ingrese su tipo">
+
+        <label for="otros">otros</label>
+        <textarea id="otros" type="text" value="{{data.otros}}" required name="otros" type="button" title="ingrese algun otro detalle"></textarea>
+    
+        <input type="submit" value="Agregar">
+        </form>
+    </main>
+    <footer></footer>
+</body>
+</html>

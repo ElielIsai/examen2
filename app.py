@@ -53,6 +53,13 @@ def agregar_dispositivos():
             return 'error'
     return render_template("form_dispositivos.html")
 
-@app.route('/verdispositivo')
+@app.route('/ver_dispositivo')
 def ver_dispositivo():
-    return render_template('ver_dispositivo.html')
+    ver_dispositivo = leer_datos()
+    return render_template('ver_dispositivo.html', data=ver_dispositivo)
+
+@app.route('/modificar_dispositivo', methods=['GET', 'POST'])
+def modificar_dispositivo():
+    ver_dispositivo = leer_datos()
+
+    return render_template('modificar.html', data=ver_dispositivo)
